@@ -1,0 +1,76 @@
+{
+  "mode": "active",
+  "node": {
+    "ok": true,
+    "schema": 1,
+    "app": "temperature_monitor",
+    "node_id": "node-001",
+    "tick_hz": 10000,
+    "period_ticks": 10000,
+    "sensor_error": 0,
+    "fido_enabled": true,
+    "fido_error": 0
+  },
+  "window_ticks": [
+    4520000,
+    5120000
+  ],
+  "expected_slots": 60,
+  "reports": 60,
+  "good_readings": 60,
+  "sensor_errors": 0,
+  "skipped": 0,
+  "expired_at_reader": 0,
+  "deadline_misses": 0,
+  "p95_response_ms": 22.7,
+  "max_response_ms": 67.5,
+  "setting_before": {
+    "ok": true,
+    "now_tick": 4503491,
+    "threshold_mdegc": 30000,
+    "generation": 6
+  },
+  "setting_after": {
+    "ok": true,
+    "now_tick": 5110097,
+    "threshold_mdegc": 31000,
+    "generation": 9
+  },
+  "requests": [
+    {
+      "slot": 457,
+      "begin_tick": 4570103,
+      "requested_mdegc": 31000,
+      "generation_before": 6,
+      "outcome": "applied",
+      "end_tick": 4610908,
+      "generation_after": 7,
+      "in_window": true,
+      "seen_in_readings": true
+    },
+    {
+      "slot": 477,
+      "begin_tick": 4770095,
+      "requested_mdegc": 30000,
+      "generation_before": 7,
+      "outcome": "applied",
+      "end_tick": 4822784,
+      "generation_after": 8,
+      "in_window": true,
+      "seen_in_readings": true
+    },
+    {
+      "slot": 497,
+      "begin_tick": 4970087,
+      "requested_mdegc": 31000,
+      "generation_before": 8,
+      "outcome": "applied",
+      "end_tick": 4983859,
+      "generation_after": 9,
+      "in_window": true,
+      "seen_in_readings": true
+    }
+  ],
+  "capture_complete": true,
+  "condition_met": true
+}

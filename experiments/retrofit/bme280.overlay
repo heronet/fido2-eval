@@ -1,0 +1,18 @@
+/ {
+	aliases {
+		retrofit-temp = &retrofit_bme280;
+	};
+};
+
+&i2c1 {
+	status = "okay";
+
+	retrofit_bme280: bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};
+
+&board_cdc_acm_uart {
+	hw-flow-control;
+};

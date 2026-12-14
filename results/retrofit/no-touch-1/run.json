@@ -1,0 +1,57 @@
+{
+  "mode": "no-touch",
+  "node": {
+    "ok": true,
+    "schema": 1,
+    "app": "temperature_monitor",
+    "node_id": "node-001",
+    "tick_hz": 10000,
+    "period_ticks": 10000,
+    "sensor_error": 0,
+    "fido_enabled": true,
+    "fido_error": 0
+  },
+  "window_ticks": [
+    10350000,
+    10950000
+  ],
+  "expected_slots": 60,
+  "reports": 60,
+  "good_readings": 60,
+  "sensor_errors": 0,
+  "skipped": 0,
+  "expired_at_reader": 0,
+  "deadline_misses": 0,
+  "p95_response_ms": 3.5,
+  "max_response_ms": 51.5,
+  "setting_before": {
+    "ok": true,
+    "now_tick": 10333783,
+    "threshold_mdegc": 31000,
+    "generation": 9
+  },
+  "setting_after": {
+    "ok": true,
+    "now_tick": 10940080,
+    "threshold_mdegc": 31000,
+    "generation": 9
+  },
+  "requests": [
+    {
+      "slot": 1040,
+      "begin_tick": 10400089,
+      "requested_mdegc": 30000,
+      "generation_before": 9,
+      "ctap_code": "0x27",
+      "ctap_error": "CTAP error: 0x27 - OPERATION_DENIED",
+      "up_requested": true,
+      "up_wait_s": 30.002578739000228,
+      "outcome": "denied_after_wait",
+      "end_tick": 10702447,
+      "generation_after": 9,
+      "in_window": true
+    }
+  ],
+  "capture_complete": true,
+  "condition_met": true
+}

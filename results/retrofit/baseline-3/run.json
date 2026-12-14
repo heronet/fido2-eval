@@ -1,0 +1,42 @@
+{
+  "mode": "baseline",
+  "node": {
+    "ok": true,
+    "schema": 1,
+    "app": "temperature_monitor",
+    "node_id": "node-001",
+    "tick_hz": 10000,
+    "period_ticks": 10000,
+    "sensor_error": 0,
+    "fido_enabled": false,
+    "fido_error": 0
+  },
+  "window_ticks": [
+    1820000,
+    2420000
+  ],
+  "expected_slots": 60,
+  "reports": 60,
+  "good_readings": 60,
+  "sensor_errors": 0,
+  "skipped": 0,
+  "expired_at_reader": 0,
+  "deadline_misses": 0,
+  "p95_response_ms": 16.3,
+  "max_response_ms": 67.5,
+  "setting_before": {
+    "ok": true,
+    "now_tick": 1802115,
+    "threshold_mdegc": 30000,
+    "generation": 0
+  },
+  "setting_after": {
+    "ok": true,
+    "now_tick": 2410105,
+    "threshold_mdegc": 30000,
+    "generation": 0
+  },
+  "requests": [],
+  "capture_complete": true,
+  "condition_met": true
+}
